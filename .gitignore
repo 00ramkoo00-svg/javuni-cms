@@ -1,0 +1,14 @@
+/bootstrap/compiled.php
+/vendor
+/db
+/app/storage
+/laravel.log
+/public/error_log
+/test.txt
+composer.phar
+composer.lock
+.env.*.php
+.env.php
+/app/storage/app.key
+.DS_Store
+Thumbs.db

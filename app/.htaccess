@@ -1,0 +1,2 @@
+AuthName "app"
+AuthUserFile "/home/rcampir/.htpasswds/public_html/javuni.ir/app/passwd"

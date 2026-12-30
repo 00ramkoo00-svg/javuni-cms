@@ -1,0 +1,2 @@
+AuthName "admin"
+AuthUserFile "/home/rcampir/.htpasswds/public_html/javuni.ir/public/admin/passwd"

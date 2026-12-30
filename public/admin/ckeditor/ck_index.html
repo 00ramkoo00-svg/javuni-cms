@@ -1,0 +1,68 @@
+<html>
+	<head>
+        
+        <script type="text/javascript" src="ckeditor.js"></script>
+        <script type="text/javascript" src="adapters/jquery.js"></script>
+        
+        <link rel="stylesheet" type="text/css" href="syntaxhighlighter3/styles/shCore.css">
+        <link rel="stylesheet" type="text/css" href="syntaxhighlighter3/styles/shThemeEclipse.css">
+        
+        <script type="text/javascript" src="syntaxhighlighter3/scripts/shCore.js"></script>
+        <script type="text/javascript" src="syntaxhighlighter3/scripts/shBrushXml.js"></script>
+        <script type="text/javascript" src="syntaxhighlighter3/scripts/shBrushPhp.js"></script>
+        <script type="text/javascript" src="syntaxhighlighter3/scripts/shBrushCss.js"></script>
+        <script type="text/javascript" src="syntaxhighlighter3/scripts/shBrushJScript.js"></script>
+        <script type="text/javascript" src="syntaxhighlighter3/scripts/shBrushSql.js"></script>
+        
+		<!--<script>
+			
+            $( document ).ready( function() {
+				
+                $('textarea.ck_textarea').ckeditor();
+				
+            });
+    
+        </script>-->
+        
+		<script>
+			
+			CKEDITOR.replace('textarea_id');
+    		
+			function show(element){
+				
+				var value=CKEDITOR.instances.textarea_id.getData();
+				
+				element.innerHTML=value;
+				
+				SyntaxHighlighter.highlight();
+				
+			}
+			
+        </script>
+        
+        <style>
+        	.text{
+				width:500px;
+				height:300px;
+				position:fixed;
+				bottom:0;
+				left:0;
+				
+				color:#fff;
+				
+				background-color:#000;
+				box-shadow:0 0 4px #000;
+			}
+        </style>
+        
+  	</head>
+    
+    <body>
+    	
+        <div class="text" onClick="show(this);"></div>
+        
+        <textarea class="ckeditor" id="textarea_id"></textarea>
+        
+  	</body>
+    
+</html>
